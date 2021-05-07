@@ -1,2 +1,2 @@
-Welcome to the web-server wiki!
+Welcome to the web-server wiki!  
 勉強用
